@@ -1,0 +1,6 @@
+.DS_Store
+image_converter/venv
+build
+__pycache__/
+tools/venv
+zmk-ls0xxvcom-driver-main/
